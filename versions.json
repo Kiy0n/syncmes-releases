@@ -3,6 +3,37 @@
   "product": "syncmes",
   "versions": [
     {
+      "version": "v0.9.0-rc.2",
+      "released_at": "2026-12-16T13:02:48Z",
+      "prerelease": true,
+      "yanked": false,
+      "yanked_reason": null,
+      "min_upgrade_from": "v0.8.2",
+      "migrations": {
+        "count": 1,
+        "data_dependent": false
+      },
+      "images": {
+        "backend": {
+          "ref": "ghcr.io/kiy0n/syncmes-backend:v0.9.0-rc.2",
+          "digest": "sha256:210dbf3ebad1ca58180c9cdd8b9b5793e4de62fba8e10650cb486d29e2155f99"
+        },
+        "frontend": {
+          "ref": "ghcr.io/kiy0n/syncmes-frontend:v0.9.0-rc.2",
+          "digest": "sha256:ae99ad6557528ec7a909136a59530fd9abf13ab1b0bb6483e992953dcd6ebcb7"
+        },
+        "pdf-service": {
+          "ref": "ghcr.io/kiy0n/syncmes-pdf-service:v0.9.0-rc.2",
+          "digest": "sha256:a567d96f122a4c03871d4c620cc43baea4f56ad6a675088da9c424afadf99c99"
+        },
+        "bundle": {
+          "ref": "ghcr.io/kiy0n/syncmes-bundle:v0.9.0-rc.2",
+          "digest": "sha256:19f8fb6e7cd38db3a10de8d079a7f60f1e9218f8808e2a8bd4b4a71a92d1e532"
+        }
+      },
+      "notes_url": "https://github.com/Kiy0n/syncmes/releases/tag/v0.9.0-rc.2"
+    },
+    {
       "version": "v0.9.0-rc.1",
       "released_at": "2026-11-30T11:52:02Z",
       "prerelease": true,
@@ -1617,7 +1648,7 @@
   ],
   "channels": {
     "stable": "v0.8.9",
-    "prerelease": "v0.9.0-rc.1"
+    "prerelease": "v0.9.0-rc.2"
   },
-  "generated_at": "2026-11-30T11:52:02Z"
+  "generated_at": "2026-12-16T13:02:48Z"
 }
